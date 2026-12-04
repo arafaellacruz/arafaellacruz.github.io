@@ -77,7 +77,7 @@ window.I18N_EN = {
  "t135": "<strong>Commitment to Delivery:</strong> In the project's last week, I concentrated on final adjustments, generating the executables and fixing the login layout and the PDF download. My focus was making sure the product reached the client in an installable state.",
  "t136": "3rd Semester: Pontual, Time Tracking System (1/2025)",
  "t137": "My role on the team: <strong>Developer (Dev Team)</strong>",
- "t138": "In the first semester of 2025, we built <strong>Pontual</strong>, a web application to track the working hours of outsourced employees. Our client, Altave, is a company working with image capture and facial recognition. The company started out with weather balloons and today applies its technology to security, such as on oil platforms.",
+ "t138": "In the first semester of 2025, we built <strong>Pontual</strong>, a web application to track the working hours of outsourced employees. Our client, Altave, is a company working with image capture and facial recognition. The company started out with tethered aerostats for monitoring and today applies its technology to security, such as on oil platforms.",
  "t139": "The client's case involved a shipyard where third-party companies perform ship maintenance. Altave's cameras identify workers and send that information to the system, which records clock-ins, calculates hours worked and computes each person's pay. The project included screens to register companies and workers, data filters, report exports and interactive dashboards. One of the challenges was correctly handling night-shift workers, whose shifts cross midnight, and allowing manual edits to records with a traceable change history.",
  "t140": {
   "alt": "Demo of the Pontual system"
@@ -86,9 +86,6 @@ window.I18N_EN = {
  "t142": "Project repository",
  "t143": "View on GitHub",
  "t144": "Technologies Used",
- "t145": {
-  "alt": "Technologies used in Pontual"
- },
  "t147": "Web interface",
  "t149": "Backend and APIs",
  "t151": "Relational database",
@@ -114,19 +111,16 @@ window.I18N_EN = {
  "t190": "4th Semester: Tráfegou!, Smart Traffic Monitoring (2/2025)",
  "t191": "My role on the team: <strong>Scrum Master</strong>",
  "t192": "In the second semester of 2025, we built <strong>Tráfegou!</strong>, a web application to support continuous monitoring of urban mobility, proposed for the City of São José dos Campos. The system consolidates traffic indicators by region, assigns monitoring levels based on the collected data, triggers automatic alerts in critical situations and records action protocols tied to each level, supporting operators' decision-making.",
- "t193": "The solution was built with a full stack architecture, using Vue.js 3 with TypeScript on the frontend, Spring Boot with Java 17 on the backend and a PostgreSQL relational database. The project also featured interactive maps to visualize the monitored regions, dashboards with indicator charts, authentication with role-based access control and continuous data processing through schedulers that updated the indicators in real time.",
+ "t193": "The solution was built with a full stack architecture, using Vue.js 3 with TypeScript on the frontend, Spring Boot with Java 17 on the backend and a PostgreSQL relational database. The project also featured interactive maps to visualize the monitored regions, dashboards with indicator charts, authentication with role-based access control and continuous data processing through schedulers that updated the indicators periodically.",
  "t194": {
   "alt": "Main dashboard of Tráfegou!"
  },
- "t195": "Main dashboard of Tráfegou!.",
+ "t195": "Main dashboard of the Tráfegou! system.",
  "t196": "Project repository",
  "t197": "View on GitHub",
  "t198": "Technologies Used",
- "t199": {
-  "alt": "Technologies used in Tráfegou!"
- },
- "t201": "Frontend",
- "t203": "Backend",
+ "t201": "Frontend, interactive maps and dashboards",
+ "t203": "Backend, APIs and schedulers that update the indicators",
  "t205": "Relational database",
  "t207": "Version control and team collaboration",
  "t208": "Personal Contributions",
@@ -147,7 +141,7 @@ window.I18N_EN = {
  "t237": "5th Semester: SCAR, Analytics for Strategic Programs (1/2026)",
  "t238": "My role on the team: <strong>Developer (Dev Team)</strong>",
  "t239": "In the first semester of 2026, we built <strong>SCAR</strong> (Resource Control and Tracking System), an analytics solution to consolidate and visualize the costs of strategic projects. Our client was <strong>SIATT</strong>, a Brazilian defense company specialized in critical embedded systems and smart missiles, responsible for initiatives such as MANSUP, the Brazilian Navy's National Surface-Launched Anti-Ship Missile.",
- "t240": "The core of the project was building a <strong>Data Warehouse</strong> able to consolidate data on materials, technical hours, projects, programs and budget, enabling historical and multidimensional analysis by time, program, project, material, employee and financial status. Data flows through a layered architecture (bronze, silver and gold) up to the dashboards, which answer questions such as: how much each project spent, the percentage deviation from budget, each project's financial health rating and which ones are at risk of overrunning. I worked on the <strong>Dev Team</strong>, with deliveries on the Python/Django backend, the DW data engineering and the Vue.js + TypeScript frontend, plus a <strong>DevOps and quality</strong> front: making sure TDD and automated tests were actually applied across the whole project.",
+ "t240": "The core of the project was building a <strong>Data Warehouse</strong> able to consolidate data on materials, technical hours, projects, programs and budget, enabling historical and multidimensional analysis by time, program, project, material, employee and financial status. Data flows through a layered architecture (bronze, silver and gold) up to the dashboards, which answer questions such as: how much each project spent, the percentage deviation from budget, each project's financial health rating and which ones are at risk of overrunning.",
  "t241": {
   "alt": "Main dashboard of SCAR"
  },
@@ -159,9 +153,8 @@ window.I18N_EN = {
  "t249": "Data Warehouse in bronze, silver and gold layers",
  "t251": "Frontend and dashboards",
  "t253": "Cost indicator charts",
- "t254": "Pytest, Vitest and Playwright",
- "t255": "Unit, integration and E2E tests with TDD",
- "t257": "Standardized environment and CI/CD pipelines",
+ "t255": "Backend unit and integration tests with TDD",
+ "t257": "Containerized, standardized environment",
  "t258": "Personal Contributions",
  "t259": "In the 1st sprint, I was responsible for the data engineering foundation of the Data Warehouse. I created the bronze and silver schemas through Django migrations, modeled the entities that make up the database structure and developed the ETL scripts that ingest raw data into the silver layer. I also created a Makefile to standardize the environment's commands and wrote the application tests following TDD, giving the team a reliable base for the remaining layers.",
  "t260": {
@@ -209,7 +202,7 @@ window.I18N_EN = {
  "t325": "Personal Contributions",
  "t326": "<strong>Working as Product Owner.</strong> In the last project of my degree I worked as <strong>Product Owner</strong>, returning to the role I started with. My path through the Scrum roles was: Product Owner in the 1st semester, developer in the 2nd, 3rd and 5th, Scrum Master in the 4th and Product Owner again in the 6th. My responsibility was the product: understanding Akaer's needs, translating them into epics and user stories, prioritizing the backlog, defining what each sprint had to deliver and validating whether what was built met what was asked. I wrote the project's three epics in the README, with each sprint's goal and scope, the delivery schedule and the Product Backlog with fourteen stories organized by priority, sprint and user role.",
  "t327": "Prioritization followed a risk-reduction logic: the 1st sprint validated the search mechanics with a sample document set before connecting Akaer's real documents; the 2nd sprint brought document upload, AI category suggestion and the approval queue; and the 3rd sprint covered authentication, roles, department visibility and the LGPD requirements, since they depended on the first two working well. At the end of each sprint, it was my job to check the deliveries against the stories' acceptance criteria before presenting them to the client at the Sprint Review.",
- "t328": "<strong>User flow.</strong> As PO, I designed the product around each role's journey. The system has three cumulative roles: the <strong>Standard</strong> user searches, asks the AI, uploads documents and tracks their uploads; the <strong>Approver</strong> does all that and also reviews the pending queue; and the <strong>Administrator</strong> manages users, department permissions, auditing, terms of use and breach notices. The centerpiece is a document's journey: nobody publishes directly to the collection. An uploaded document enters the pending queue already carrying an AI-suggested category, an approver reads the file, corrects the title, description and category and decides whether to publish it or return it with a reason, and the author follows every status change. Since the category defines which departments can see the document, human review is what guarantees that search only shows reliable information to the people entitled to it.",
+ "t328": "<strong>User flow.</strong> As PO, I designed the product around each role's journey. The system has three cumulative roles: the <strong>User</strong> searches, asks the AI, uploads documents and tracks their uploads; the <strong>Approver</strong> does all that and also reviews the pending queue; and the <strong>Administrator</strong> manages users, department permissions, auditing, terms of use and breach notices. The centerpiece is a document's journey: nobody publishes directly to the collection. An uploaded document enters the pending queue already carrying an AI-suggested category, an approver reads the file, corrects the title, description and category and decides whether to publish it or return it with a reason, and the author follows every status change. Since the category defines which departments can see the document, human review is what guarantees that search only shows reliable information to the people entitled to it.",
  "t329": {
   "alt": "Document flow in Akpedia: upload, under review, review, published or returned"
  },
@@ -243,7 +236,7 @@ window.I18N_EN = {
  "t363": "<strong>Backlog management and user stories:</strong> Writing stories from each role's point of view, such as \"avoid reading an entire document to find out its category\" for the approver, required thinking about the user's problem before the technical solution. Ordering the backlog by risk and dependency, as well as importance, is what gave the sprint sequence its meaning.",
  "t364": "<strong>User flow mapping:</strong> Thinking through a document's complete journey, from upload to publication or return, revealed gaps that a list of screens would hide: what the author sees while waiting, what happens when the approver rejects, and why the reason needs to go back to the uploader. Every state in the flow became an acceptance criterion.",
  "t365": "<strong>LGPD and data privacy:</strong> Validating LGPD took me from reading the law to verifiable behaviors in the system: can users refuse the terms? What remains when they delete their account? Can the incident notice go out without the ANPD having been informed? As a Database student, it was especially interesting to see how to anonymize a record without breaking its relationships with documents, acceptances and the audit log.",
- "t366": "<strong>Semantic search with embeddings and pgvector:</strong> It was my first contact with vector search. Unlike a keyword SQL query, the search compares the meaning of the question with that of the documents, and details such as the model's query prefix, validating the vector dimensions and the minimum relevance score make a direct difference in result quality. As a Database student, seeing PostgreSQL work as a vector database broadened my view of what a relational database can do. This experience connects directly with my work at Ericsson, where I build RAG and GraphRAG architectures to give context to AI agents.",
+ "t366": "<strong>Semantic search with embeddings and pgvector:</strong> It was my first contact with vector search. Unlike a keyword SQL query, the search compares the meaning of the question with that of the documents, and details such as the model's query prefix, validating the vector dimensions and the minimum relevance score make a direct difference in result quality. Seeing PostgreSQL work as a vector database broadened my view of what a relational database can do. This experience connects directly with my work at Ericsson, where I build RAG and GraphRAG architectures to give context to AI agents.",
  "t367": "<strong>Spring Boot + Java and Python + FastAPI:</strong> The search route spans two services in different languages. Defining the contract between them, with the vector and the model information flowing from the ML service to the backend, reinforced the importance of clear interfaces in a distributed architecture.",
  "t368": "<strong>Technical and user documentation:</strong> Writing manuals for non-programmers meant swapping technical vocabulary for concrete, verifiable steps. Documenting the system from its users' point of view was also a way to validate whether the product made sense as a whole.",
  "t370": "Product Vision",
@@ -272,7 +265,7 @@ window.I18N_EN = {
  "t397": "AlgLog, the support guide I wrote for the students. Click the cover to download it.",
  "t398": "Teaching what I had learned only a short time before made me understand the concepts more deeply and explain the same idea in several different ways, until I found the one that made sense to each student.",
  "t399": "How I got to Fatec",
- "t400": "One project per semester, with real clients and different roles on the team.",
+ "t400": "One project per semester, with different roles on the team. From the 3rd semester on, the projects were built for real clients: Altave, the City of São José dos Campos, SIATT and Akaer.",
  "t401": "Download PDF",
  "t402": "Grateful for every choice, abundance in every drop.",
  "t403": "Designed and developed by Rafaella Cruz",
@@ -280,19 +273,19 @@ window.I18N_EN = {
  "t405": "learn more",
  "t406": "hide",
  "t407": "Proactivity",
- "t408": "<strong>Proactivity:</strong> I took on the system's distribution for the final delivery: I generated the <code>.jar</code> and <code>.exe</code> executables, wrote the manuals and fixed the packaged PDF download, so the client received a product ready to install.",
+ "t408": "<strong>Proactivity:</strong> This was the semester I learned to look beyond my own task and ask what was still missing for the product to reach the client. Nobody had taken on distribution, and I realized that without it, all of the team's work would stay stuck in the IDE.",
  "t409": "Proactivity",
- "t410": "<strong>Proactivity:</strong> I took on the challenge of learning Figma in the 1st sprint to turn the visual identity into interactive prototypes, and I set the application's default time zone, a detail that directly affected pay calculation.",
+ "t410": "<strong>Proactivity:</strong> This semester, proactivity showed up as a willingness to leave my comfort zone: taking on a tool I had never used when the sprint already depended on it, and raising risks nobody had asked me to look at.",
  "t411": "Proactivity",
  "t412": "<strong>Proactivity:</strong> Even as Scrum Master, I created the frontend foundation from scratch and wrote the <code>Dockerfile</code> and <code>docker-compose</code> early on, so the whole team started developing in the same environment.",
  "t413": "Proactivity",
- "t414": "<strong>Proactivity:</strong> In the extra sprint, I used the time to improve frontend quality: I created reusable components and the <code>useChartsBase</code> composable to remove duplicated code across screens built by teammates.",
+ "t414": "<strong>Proactivity:</strong> The extra sprint could have been used just to close pending items. I chose to treat it as a chance to make the code easier to maintain for the whole team, looking at what was repeated across screens built by different people.",
  "t415": "Organization",
- "t416": "<strong>Organization:</strong> I created the Makefile that standardized the environment's commands and set up the test suite structure (settings, fixtures and commands), giving the team a single way to run and validate the project.",
+ "t416": "<strong>Organization:</strong> In a team of eight, I realized organization had to live in the project itself, not just in each person's head. Standardizing commands and structures was how I turned agreements into something any member could follow without having to ask.",
  "t417": "Proactivity",
- "t418": "<strong>Proactivity:</strong> Beyond the PO role, I built the semantic search route in the 1st sprint and wrote the installation and user manuals in the final stretch of the project.",
+ "t418": "<strong>Proactivity:</strong> As PO, I could have stayed on the backlog alone. I also chose to get into the code of the project's riskiest feature, which gave me a more concrete sense of the effort behind the stories I was writing.",
  "t419": "Organization",
- "t420": "<strong>Organization:</strong> I structured the README with the epics, the delivery schedule and the Product Backlog organized by priority, sprint and user role, which served as the team's reference throughout the semester.",
+ "t420": "<strong>Organization:</strong> As PO, organizing stopped being about my own work and became about giving the team a single place to know what comes next and why. Keeping that material up to date every sprint was as important as writing it.",
  "t421": "I thank my family, who stood by me at every step, and my project teammates who were with me until the last semester. I especially thank the professors who were dedicated and believed in me: they had a huge influence on my being able to finish such a challenging journey.",
  "t422": "Thank you to my advisor, <strong>Prof. Eduardo Sakaue</strong>, who, despite all the challenges and the nerve-racking validations, taught me to persevere and to believe much more in my potential. Beyond a professor, you became a great friend I want to keep for life. Even with your intimidating manner, you taught us that discipline is extremely important and that the more knowledge we seek, the wider our view of things and of life becomes. And also that it isn't worth being so hard on ourselves: looking at reality and at our achievements is extremely important. Thank you from the bottom of my heart.",
  "t423": "fatec sjc · 2026",
@@ -329,5 +322,14 @@ window.I18N_EN = {
  "t450": {
   "alt": "Fatec's 11th Internal Programming Marathon card featuring team Pythicipantes: Davi Soares, Isabelly Sousa and Rafaella Cruz"
  },
+ "t452": "Authentication and change auditing",
+ "t453": "Standardized environment with Dockerfile and docker-compose",
+ "t454": "Sprint and backlog management",
+ "t455": "In the skills, the stars show my level at the end of each semester: 1 = basic, 5 = proficient.",
+ "t456": "Product &amp; Process",
+ "t457": "This semester I worked as a <strong>developer</strong> on the Dev Team, with deliveries on the Python/Django backend, the DW data engineering and the Vue.js + TypeScript frontend. I also took on a <strong>DevOps and quality</strong> front: making sure TDD and automated tests were actually applied across the whole project.",
+ "t458": "Frontend unit tests",
+ "t459": "E2E navigation tests",
+ "t460": "CI pipelines with lint and tests",
  "t451": "Team Pythicipantes at Fatec's 11th Internal Programming Marathon."
 };
